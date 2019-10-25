@@ -1,3 +1,3 @@
 Welcome to the Anna wiki!
 
-[ves a prova 2](prova 2)
+[ves a prova 2](Prova 2)
